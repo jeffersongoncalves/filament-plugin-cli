@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.1] - 2026-12-01
+
+### Build
+
+- **deps-dev:** Bump the composer-deps group with 2 updates
+- **deps-dev:** Bump the composer-deps group with 2 updates (#18)
+- **deps-dev:** Bump phpstan/phpstan
+
+### CI/CD
+
+- Sync dependabot-auto-merge with the approved template (#20)
+
+### Dependencies
+
+- **deps:** Update laravel-zero-package-scaffold to 1.1.1 (#21)
+
 ## [1.3.0] - 2026-11-18
 
 ### CI/CD
