@@ -2190,16 +2190,16 @@
         },
         {
             "name": "jeffersongoncalves/laravel-zero-package-scaffold",
-            "version": "1.1.1",
+            "version": "1.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jeffersongoncalves/laravel-zero-package-scaffold.git",
-                "reference": "18368c10f7a30bbc42f868f660421d608e3005a5"
+                "reference": "7565d1b35f016d905b2c85f9ef3f36ec2ed11ae4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jeffersongoncalves/laravel-zero-package-scaffold/zipball/18368c10f7a30bbc42f868f660421d608e3005a5",
-                "reference": "18368c10f7a30bbc42f868f660421d608e3005a5",
+                "url": "https://api.github.com/repos/jeffersongoncalves/laravel-zero-package-scaffold/zipball/7565d1b35f016d905b2c85f9ef3f36ec2ed11ae4",
+                "reference": "7565d1b35f016d905b2c85f9ef3f36ec2ed11ae4",
                 "shasum": ""
             },
             "require": {
@@ -2237,7 +2237,7 @@
                 "scaffold"
             ],
             "support": {
-                "source": "https://github.com/jeffersongoncalves/laravel-zero-package-scaffold/tree/1.1.1"
+                "source": "https://github.com/jeffersongoncalves/laravel-zero-package-scaffold/tree/1.1.2"
             },
             "funding": [
                 {
@@ -2245,8 +2245,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-01T12:35:06+00:00",
-            "published-time": "2026-12-01T12:56:49+00:00"
+            "time": "2026-12-03T20:48:44+00:00",
+            "published-time": "2026-12-03T20:48:57+00:00"
         },
         {
             "name": "jeffersongoncalves/laravel-zero-self-update",
