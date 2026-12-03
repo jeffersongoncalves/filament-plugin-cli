@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.2] - 2026-12-03
+
+### Dependencies
+
+- **deps:** Update laravel-zero-package-scaffold to 1.1.2 (#22)
+
 ## [1.3.1] - 2026-12-01
 
 ### Build
