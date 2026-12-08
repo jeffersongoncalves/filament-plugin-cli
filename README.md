@@ -4,6 +4,9 @@
 
 </div>
 
+> [!WARNING]
+> **Abandoned.** filament-plugin-cli is replaced by **[filament-plugin-rust](https://github.com/jeffersongoncalves/filament-plugin-rust)**: the same `filament-plugin` command (create, branch, verify, publish) as one native binary, no PHP needed to run it, byte-identical generated files. Install it with `scoop bucket add filament-plugin-rust https://github.com/jeffersongoncalves/filament-plugin-rust` then `scoop install filament-plugin-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/filament-plugin-rust/releases). Run `composer global remove jeffersongoncalves/filament-plugin-cli` first so the two `filament-plugin` commands don't clash. This repository is archived and gets no more updates.
+
 # Filament Plugin CLI
 
 Scaffold new open-source Filament plugins with **multi-branch** git already configured, built with [Laravel Zero](https://laravel-zero.com/). Fully non-interactive — every input is an argument or a flag, so it's meant to be driven by an AI agent (e.g. Claude Code's `filament-plugin-creator` skill) as much as by a human.

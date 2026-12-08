@@ -4,6 +4,7 @@
     "keywords": ["laravel", "filament", "cli", "laravel-zero", "filament-plugin", "scaffold", "spatie", "devtools"],
     "homepage": "https://github.com/jeffersongoncalves/filament-plugin-cli",
     "type": "project",
+    "abandoned": true,
     "license": "MIT",
     "authors": [
         {
